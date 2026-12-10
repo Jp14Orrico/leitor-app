@@ -96,7 +96,7 @@ users/{uid}/history/{postId}    → { postId, title, viewedAt }
 ### 1. Clonar e instalar
 
 ```bash
-git clone https://github.com/SEU-USUARIO/leitor-app.git
+git clone https://github.com/Jp14Orrico/leitor-app.git
 cd leitor-app
 npm install
 ```
